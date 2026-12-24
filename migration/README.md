@@ -21,6 +21,13 @@ no new Python tooling is introduced.
 | `relicense-commit.sh` | commits and pushes every clone with one message |
 | `sizes.sh`, `heads.sh`, `retry-failed.sh` | helpers used while surveying |
 
+Second pass, same day (MITPA-1.1 -> 1.2):
+
+| Script | What it does |
+|---|---|
+| `bump-version.sh` | re-applies the new LICENSE to every clone, rewrites `MITPA-1.1` mentions to `MITPA-1.2`, commits |
+| `refresh-license.sh` | after a further edit of the LICENSE text, regenerates `LICENSE` + `NOTICE` and amends the unpushed 1.2 commit |
+
 ## Rules the pass followed
 
 1. **Only the author's own MIT licences.** Forks (`isFork`), AGPL/GPL/CC0/proprietary licences and
