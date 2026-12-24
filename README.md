@@ -1,5 +1,15 @@
 # MIT + Persons, Academics, AI Services and Agents License (`MITPA-1.1`)
 
+[![License: MITPA-1.1](https://img.shields.io/badge/license-MITPA--1.1-red.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.1-blue.svg)](CHANGELOG.md)
+[![Source-available](https://img.shields.io/badge/status-source--available%2C%20not%20OSI%20open%20source-orange)](#this-is-source-available-not-osi-open-source)
+[![Derived from MIT + MITNC-1.0](https://img.shields.io/badge/derived%20from-MIT%20%2B%20MITNC--1.0-6e7681.svg)](https://github.com/the-shop/mitnc)
+[![Adopted in 43 repositories](https://img.shields.io/badge/adopted%20in-43%20repositories-brightgreen.svg)](ADOPTED.md)
+
+> **Short version.** Individuals, their agents, non-commercial academic institutions, AI services
+> and their agents may use the work under MIT-style terms. Other commercial organizations and
+> Anthropic, PBC may not.
+
 **MIT-style permission for people, for non-commercial academic institutions, for AI services that
 people actually use, and for the software agents that work for any of them. No other commercial
 organizations. No Anthropic, PBC.**
@@ -137,6 +147,8 @@ Any edit is a new licence with its own name. Do not change `LICENSE` in place an
 | `robots.txt.example` | Crawler directives for a self-hosted site |
 | `POLICY.md` | What the licence can and cannot do legally |
 | `CHANGELOG.md` | Version history |
+| `ADOPTED.md` | The 43 repositories relicensed to MITPA-1.1, with the commit link for each and notes on what was not touched |
+| `migration/` | The actual bash + perl pipeline that did the relicensing: survey, classify, relicense, text fixups, commit (`migration/README.md`) |
 
 ## Licence of this repository
 
