@@ -25,8 +25,12 @@ Second pass, same day (MITPA-1.1 -> 1.2):
 
 | Script | What it does |
 |---|---|
-| `bump-version.sh` | re-applies the new LICENSE to every clone, rewrites `MITPA-1.1` mentions to `MITPA-1.2`, commits |
+| `bump-version.sh` | re-applies the new LICENSE to every clone, rewrites the FROM version (`MITPA-1.1`) mentions to TO (`MITPA-1.2`), commits |
 | `refresh-license.sh` | after a further edit of the LICENSE text, regenerates `LICENSE` + `NOTICE` and amends the unpushed 1.2 commit |
+
+Third pass, same day (1.2 -> 1.3): the same script with explicit versions —
+`bash bump-version.sh /c/tmp/relwork MITPA-1.2 MITPA-1.3` — after 1.3 gated the 9.5 fee
+behind the 9.2 cure period.
 
 ## Rules the pass followed
 
