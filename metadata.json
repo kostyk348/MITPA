@@ -1,19 +1,23 @@
 {
-  "id": "LicenseRef-MITPA-1.1",
+  "id": "LicenseRef-MITPA-1.2",
   "name": "MIT + Persons, Academics, AI Services and Agents License",
-  "short_name": "MITPA-1.1",
-  "version": "1.1",
+  "short_name": "MITPA-1.2",
+  "version": "1.2",
   "date": "2026-12-24",
-  "canonical_url": "https://github.com/kostyk348/MITPA-1.0",
+  "canonical_url": "https://github.com/kostyk348/MITPA",
   "language": "eng",
   "osi_approved": false,
   "fsf_free": false,
   "debian_free": false,
   "source_available": true,
-  "derived_from": ["MIT", "MITNC-1.0"],
+  "derived_from": [
+    "MIT",
+    "MITNC-1.0"
+  ],
   "versions": {
     "1.0": "natural persons, academic institutions (non-commercial), their agents",
-    "1.1": "1.0 plus AI Service Providers for AI Service Use"
+    "1.1": "1.0 plus AI Service Providers for AI Service Use",
+    "1.2": "AI Service Provider defined by a distinct AI line, unit, division or team rather than primary activity; adds declaration (3.5), no-enclosure of outputs (5.5), unauthorised-use fee (9.5); Anthropic PBC exclusion kept"
   },
   "licensees": {
     "natural_person": true,
@@ -32,38 +36,95 @@
     "agent_of_excluded_entity": false
   },
   "academic_use": {
-    "allowed": ["teaching", "study", "non-commercial-research", "publishing-research-outputs"],
-    "not_allowed": ["commercial-products", "paid-services", "work-for-a-commercial-partner", "spin-offs-without-license"],
+    "allowed": [
+      "teaching",
+      "study",
+      "non-commercial-research",
+      "publishing-research-outputs"
+    ],
+    "not_allowed": [
+      "commercial-products",
+      "paid-services",
+      "work-for-a-commercial-partner",
+      "spin-offs-without-license"
+    ],
     "definition": "university, college, school, library, archive, museum, or not-for-profit research institute or research hospital, not a Commercial Entity and not controlled by one"
   },
   "ai_service_use": {
-    "who": "a Commercial Entity whose primary activity is development, training, fine-tuning, evaluation, hosting or provision of AI/ML models, inference services or autonomous agents to third parties, excluding Anthropic PBC and its affiliates",
-    "allowed": ["training", "fine-tuning", "evaluation", "deployment", "operation", "making the work available inside its AI services"],
-    "not_allowed": ["standalone resale of the work or derivative", "use for other business lines", "passing the work to an excluded entity", "parent or affiliate use"],
-    "ai_training_allowed": true
+    "who": "a Commercial Entity (not Anthropic PBC or an affiliate) that operates a distinct AI line, unit, division or team engaged in research, development, training, fine-tuning, evaluation, hosting or provision of AI/ML models, inference services or autonomous agents; the grant is limited to that AI line and to AI Service Use",
+    "allowed": [
+      "training",
+      "fine-tuning",
+      "evaluation",
+      "deployment",
+      "operation",
+      "making the work available inside its AI services"
+    ],
+    "not_allowed": [
+      "standalone resale of the work or derivative",
+      "use outside the AI line, unit, division or team",
+      "passing the work to an excluded entity",
+      "parent, affiliate or other-division use"
+    ],
+    "ai_training_allowed": true,
+    "declaration_required": true,
+    "declaration_where": [
+      "model card",
+      "service documentation",
+      "NOTICE file"
+    ],
+    "anti_enclosure": "no ToS or technical measure may prohibit users from using, reproducing, publishing or sharing outputs for research, evaluation or building other (including competing) models or services"
   },
   "permissions": [
-    "use", "copy", "modify", "merge", "publish", "distribute", "sublicense-to-permitted-licensees", "sell",
-    "commercial-use-by-natural-person", "ai-training-by-permitted-licensees", "ai-evaluation-by-permitted-licensees"
+    "use",
+    "copy",
+    "modify",
+    "merge",
+    "publish",
+    "distribute",
+    "sublicense-to-permitted-licensees",
+    "sell",
+    "commercial-use-by-natural-person",
+    "ai-training-by-permitted-licensees",
+    "ai-evaluation-by-permitted-licensees"
   ],
   "conditions": [
-    "copyright-notice", "license-notice", "state-changes", "no-distribution-to-excluded-entities",
+    "copyright-notice",
+    "license-notice",
+    "state-changes",
+    "no-distribution-to-excluded-entities",
     "sublicense-only-to-permitted-licensees-and-on-same-terms"
   ],
   "limitations": [
-    "no-warranty", "no-liability", "no-trademark-license", "nontransferable",
+    "no-warranty",
+    "no-liability",
+    "no-trademark-license",
+    "nontransferable",
     "patent-grant-to-permitted-licensees-only"
   ],
   "ai": {
-    "training_allowed_for": ["natural_person", "agent_of_natural_person", "academic_institution_non_commercial_academic_use", "ai_service_provider_for_ai_service_use"],
-    "training_prohibited_for": ["commercial_entity_other_than_ai_service_provider", "anthropic_pbc", "agent_of_excluded_entity"],
+    "training_allowed_for": [
+      "natural_person",
+      "agent_of_natural_person",
+      "academic_institution_non_commercial_academic_use",
+      "ai_service_provider_for_ai_service_use"
+    ],
+    "training_prohibited_for": [
+      "commercial_entity_other_than_ai_service_provider",
+      "anthropic_pbc",
+      "agent_of_excluded_entity"
+    ],
     "outputs_of_permitted_use": "unrestricted",
     "tdm_reservation": "EU Directive 2019/790 Art. 4(3); UK CDPA s.29A; equivalent worldwide",
     "anti_evasion": "no routing the work or model outputs to an excluded entity"
   },
   "agent_notice": {
     "the_principal_holds_the_rights": true,
-    "agent_acts_on_behalf_of": ["natural_person", "academic_institution", "ai_service_provider"],
+    "agent_acts_on_behalf_of": [
+      "natural_person",
+      "academic_institution",
+      "ai_service_provider"
+    ],
     "agent_without_legal_personality": true,
     "excluded_if_created_or_operated_for_excluded_entity": true
   },
@@ -73,5 +134,11 @@
     "cure_period_days_for_unintentional_breach": 30,
     "downstream_compliant_licensees_unaffected": true
   },
-  "license_text_license": "CC0-1.0"
+  "license_text_license": "CC0-1.0",
+  "unauthorised_use_fee": {
+    "amount": 1000,
+    "currency": "EUR",
+    "per": "calendar month or part",
+    "note": "reasonable royalty; payment is not a licence and does not cure the breach"
+  }
 }

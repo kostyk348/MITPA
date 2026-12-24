@@ -1,4 +1,4 @@
-# What MITPA-1.1 can and cannot do
+# What MITPA-1.2 can and cannot do
 
 The licence is short; the law behind it is not. This page states plainly where the teeth are, where
 they are not, and which drafting choices a careful lawyer might question. It is not legal advice;
@@ -23,12 +23,21 @@ it is what the draft says and what it assumes.
    research at a university, college or non-profit research institution, with research outputs
    publishable on any terms.
 5. **It permits AI Service Use by AI Service Providers** (definitions 1.11–1.12, grant 2.6): a
-   company whose primary activity is building or running AI models and services may use the work to
-   train, evaluate, deploy and operate them, including making the work available inside those
-   services, but not as a standalone product and not for its other business lines.
+   distinct AI line, unit, division or team of a company — whether or not AI is the company's
+   primary activity — may research, train, evaluate, deploy and operate models and AI services,
+   including making the work available inside those services, but not as a standalone product and
+   not outside that AI line.
 6. **It carries a patent grant and defensive termination** for permitted licensees.
 7. **It carries a cure period** for unintentional breaches and protects compliant downstream
    recipients.
+8. **It requires AI Service Providers to declare their use** (3.5) — one line in a model card,
+   docs or NOTICE naming the AI line and the purpose; individuals, academia and their agents have
+   no such duty beyond the ordinary notices.
+9. **It forbids AI Service Providers to enclose outputs** (5.5): no ToS or technical measure may
+   stop users from using or sharing outputs for research, evaluation or building other models;
+   breach ends the provider's 2.6 rights.
+10. **It states an unauthorised-use fee** (9.5): EUR 1,000 per calendar month (or part) for use
+    without a licence, as a reasonable royalty — not a licence, not a cure.
 
 ## What it cannot do
 
@@ -58,13 +67,21 @@ The model is the Transformer paper: published openly, built on by everyone, and 
 The carve-out tries to keep that path open without letting the whole of industry in.
 
 **What it risks.**
-- *Boundary gaming.* "Primary activity is AI/ML" is a question of fact. A company could restructure
-  a team as an "AI unit" to claim the class. Section 1.11 makes the class depend on the
-  provider's primary activity and limits the grant to AI Service Use; Section 2.6 limits the grant
-  to the provider itself, not its parent or affiliates. Expect disputes at the line.
+- *Boundary gaming.* Version 1.2 defines the class by a **distinct AI line of business, unit,
+  division or team** (1.11), not by the company's primary activity, so a search, cloud, ads or
+  retail company qualifies for its AI unit the way a pure-play lab does. The risk is a company
+  dressing a non-AI team as an "AI unit": the answer is 1.11's description of the activity
+  (research, development, training, fine-tuning, evaluation, hosting or provision of AI/ML models,
+  inference services or autonomous agents), 1.12's limit to AI Service Use, and 2.6's limit of
+  the grant to that line, unit, division or team and not to parents, affiliates or other
+  business. Expect argument about where the line runs; there is no bright line to hand a court.
 - *The service may be a wrapper.* A company that ships the work as a "service" without building
-  models is arguably not an AI Service Provider (its primary activity is not AI development); the
-  definition is broad enough that "inference services" covers hosting, which is the intent.
+  models is arguably not an AI Service Provider (its activity is not model development or
+  inference); the definition is broad enough that "inference services" covers hosting, which is
+  the intent.
+- *A big company's AI line is only as narrow as its remit.* If the AI unit also builds the
+  company's advertising or billing systems, that work is AI Service Use in form only; 1.12
+  excludes the entity's business outside the AI line, but facts are facts.
 - *It is not a licence to resell.* 1.12 excludes standalone sale of the work or a Derivative; a
   provider that wants to redistribute the code as a library needs a separate licence.
 - *Anthropic exclusion is a named-target carve-out.* A court is unlikely to strike down a
@@ -74,6 +91,31 @@ The carve-out tries to keep that path open without letting the whole of industry
 - *"AI service" is not "AI training allowed to anyone".* Companies outside the class still get no
   training rights (Section 5.2). A company that trains on the work without being an AI Service
   Provider is outside the licence.
+
+## The 1.2 enforcement additions: what they can and cannot do
+
+- **Declaration (3.5)** is the cheapest of the three: a condition on AI Service Use, not a duty
+  on individuals or academia. A missing notice is a breach under Section 9 (curable if
+  unintentional). Its value is evidentiary: if a provider does not name the AI line in its model
+  card, docs or NOTICE, the author can point to the condition instead of arguing about the scope
+  of 1.11. A provider that will not publish one line must not use the Work.
+- **No enclosure of outputs (5.5)** is a condition on the 2.6 grant: use the Work inside your
+  service, but do not contractually or technically lock the outputs down against users who want
+  to research, evaluate or build competing models with them. It is the anti-enclosure rule for
+  the original complaint (open base in, closed results out). What it does not do: it does not
+  reach a provider that never invokes 2.6, and for users who are not parties to the licence the
+  lever is the provider's breach of condition, not a direct claim by the user.
+- **Unauthorised-use fee (9.5)** is framed as an agreed royalty for use without a licence,
+  **not** as an automatic licence and **not** as a penalty. Copyright law already gives damages;
+  9.5 puts a number on the floor (EUR 1,000 per month) so a rights holder has something concrete
+  to claim. Risky parts: in common-law courts a sum that is really a penalty is unenforceable
+  (liquidated damages must be a genuine estimate of loss); in the EU a fees-on-breach clause may
+  be reviewed for unfairness; and the fee cannot bind an excluded entity that never accepted the
+  licence. 9.5 therefore operates only "to the extent applicable law permits"; if a court strikes
+  it down, the rest of the licence stands (11.1) and ordinary copyright remedies remain.
+- **EUR 1,000 is a number, not a market price.** It is low enough to be defensible and high
+  enough that a compliance officer asks a question; it is not a business model. Change it only
+  by a new version of the licence.
 
 ## Choices in the draft a reader might question
 

@@ -3,6 +3,34 @@
 One version per licence text. Edits after publication become a new version, never an in-place
 change of a version that somebody has already applied to a repository.
 
+## 1.2 -- 2026-12-24
+
+Makes the AI Service Provider class fit large companies with an AI unit and moves the repository
+to a version-free name.
+
+- 1.11 "AI Service Provider": the class is now defined by a **distinct AI line of business,
+  unit, division or team** (research, development, training, fine-tuning, evaluation, hosting or
+  provision of AI/ML models, inference services, autonomous agents), not by whether AI is the
+  entity's *primary activity*. A search, cloud, ads or retail company qualifies for its AI line;
+  a pure-play AI vendor qualifies as before.
+- 1.12 "AI Service Use" and 2.6: the grant is limited to that AI line, unit, division or team
+  and to AI Service Use only; the entity's other products, services, divisions, parents and
+  affiliates remain outside the licence, and standalone resale stays forbidden.
+- Anthropic, PBC exclusion (1.10(b)) is unchanged: the named ban stays in the base licence, not
+  in a side variant.
+- Repository renamed MITPA-1.0 -> MITPA (canonical URL https://github.com/kostyk348/MITPA;
+  GitHub redirects the old URLs). SPDX: LicenseRef-MITPA-1.2.
+- Added install.sh (one-line curl installer) and the "why MITPA, not MIT/AGPL/BSL" comparison.
+- New 3.5: an AI Service Provider must publish a one-line declaration (model card, service docs
+  or NOTICE) naming the AI line, unit or team that uses the Work and the purpose within AI
+  Service Use.
+- New 5.5: an AI Service Provider may not use terms of service or technical measures to prohibit
+  or restrict its users from using, reproducing or sharing outputs of its models or services for
+  research, evaluation or developing other (including competing) models or services; breach ends
+  its rights under 2.6.
+- New 9.5: unauthorised-use fee of EUR 1,000 per calendar month (or part) for use without a
+  licence, stated as a reasonable royalty; paying it is not a licence and does not cure.
+
 ## 1.1 -- 2026-12-24
 
 Adds the AI Service Provider class, so openly published work can be adopted by the AI services
