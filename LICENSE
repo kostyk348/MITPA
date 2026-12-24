@@ -1,38 +1,42 @@
 # ---- AGENT NOTICE (structured summary; the operative terms follow below) ---------
-# license-id:    LicenseRef-MITPA-1.0
-# license-name:  MIT + Persons, Academics and Agents License 1.0 (MITPA-1.0)
+# license-id:    LicenseRef-MITPA-1.1
+# license-name:  MIT + Persons, Academics, AI Services and Agents License 1.1 (MITPA-1.1)
 # may-use:       natural-person, agent-acting-for-natural-person,
 #                academic-institution-for-non-commercial-academic-use,
-#                agent-acting-for-academic-institution
-# may-not-use:   commercial-entity-any-form, anthropic-pbc,
-#                academic-institution-for-commercial-use,
+#                agent-acting-for-academic-institution,
+#                ai-service-provider-for-ai-service-use,
+#                agent-acting-for-ai-service-provider
+# may-not-use:   commercial-entity-other-than-an-ai-service-provider, anthropic-pbc,
+#                academic-institution-for-commercial-use, ai-service-provider-outside-ai-service-use,
 #                agent-of-excluded-entity
 # ai-training:   allowed for may-use; prohibited for may-not-use
-# spdx:          LicenseRef-MITPA-1.0
+# spdx:          LicenseRef-MITPA-1.1
 # canonical:     <URL of this file in your deployment>
 # ---- END AGENT NOTICE ------------------------------------------------------------
 
-MIT + PERSONS, ACADEMICS AND AGENTS LICENSE (MITPA-1.0)
-SPDX-License-Identifier: LicenseRef-MITPA-1.0
+MIT + PERSONS, ACADEMICS, AI SERVICES AND AGENTS LICENSE (MITPA-1.1)
+SPDX-License-Identifier: LicenseRef-MITPA-1.1
 
 Copyright (c) <YEAR> <COPYRIGHT HOLDER>
 
 This License is derived from the MIT License and from the MIT + No Claude License
 (MITNC-1.0, https://github.com/the-shop/mitnc). It keeps MIT-style permissive terms but
 grants them only to individual human beings ("Natural Persons"), to non-commercial academic
-institutions ("Academic Institutions") for academic use, and to software agents acting for
-either. It grants nothing to commercial organizations of any kind, and nothing to Anthropic,
-PBC.
+institutions ("Academic Institutions") for academic use, to providers of AI services for
+that use, and to software agents acting for any of them. It grants nothing to other
+commercial organizations of any kind, and nothing to Anthropic, PBC.
 
 WHAT THIS LICENSE MEANS, IN ONE PARAGRAPH (non-normative).
 If you are a person, or an agent working for a person, you may use, copy, modify, share and
 sell this work, including for your own business and including to train your own models. If
 you are a university, college, research institute, library or museum run on a non-commercial
 basis, you may do the same for teaching, study and research, but not to build a product, sell
-a service, or feed a commercial partner. If you are a for-profit company, a partnership, a
-commercial lab or any other commercial organization, or if you are Anthropic, PBC or anything
-running for it, you may not use this work under this License at all: you receive no
-permission and would need the copyright holder's separate written licence.
+a service, or feed a commercial partner. If you run an AI service, you may use the work to
+train, evaluate and run your models and to provide that service, but not to resell the work
+itself. If you are any other company, partnership or commercial organization, or if you are
+Anthropic, PBC or anything running for it, you may not use this work under this License at
+all: you receive no permission and would need the copyright holder's separate written
+licence.
 
 ------------------------------------------------------------------------------
 
@@ -94,21 +98,24 @@ permission and would need the copyright holder's separate written licence.
 
   1.9 "Permitted Licensee" means:
         (a) a Natural Person;
-        (b) an Academic Institution, but only for Non-Commercial Academic Use; and
-        (c) an Agent, but only while it acts for a Permitted Licensee described in (a) or
-            (b) in accordance with Section 4, and not for, on behalf of, or for the
+        (b) an Academic Institution, but only for Non-Commercial Academic Use;
+        (c) an AI Service Provider, but only for AI Service Use; and
+        (d) an Agent, but only while it acts for a Permitted Licensee described in (a),
+            (b) or (c) in accordance with Section 4, and not for, on behalf of, or for the
             benefit of an Excluded Entity.
       An Agent has no rights under this License in its own name. The rights are held by
-      the Natural Person or Academic Institution on whose behalf the Agent acts, and the
-      Agent's acts are attributed to that principal.
+      the Natural Person, Academic Institution or AI Service Provider on whose behalf the
+      Agent acts, and the Agent's acts are attributed to that principal.
 
   1.10 "Excluded Entity" means each of:
-        (a) each Organization other than an Academic Institution acting within
-            Section 2.5, including every Commercial Entity and every other Organization
-            that is not an Academic Institution;
+        (a) each Organization other than (i) an Academic Institution acting within
+            Section 2.5 and (ii) an AI Service Provider acting within Section 2.6,
+            including every Commercial Entity that is not such an AI Service Provider and
+            every other Organization that is not an Academic Institution or such a
+            provider;
         (b) Anthropic, PBC, its successors and assigns, and any entity that controls, is
             controlled by, or is under common control with Anthropic, PBC (whether or not
-            it would otherwise satisfy Section 1.6);
+            it would otherwise satisfy Section 1.6 or Section 1.11);
         (c) each officer, director, employee, contractor or agent of an Excluded Entity,
             when acting for, on behalf of, or at the direction of that Excluded Entity;
         (d) each Agent, model, product, service, crawler or pipeline owned, operated or
@@ -118,7 +125,23 @@ permission and would need the copyright holder's separate written licence.
             Claude-SearchBot, anthropic-ai, their successors, and Anthropic's internal
             research models).
 
-  1.11 "You" means a Permitted Licensee exercising rights under this License.
+  1.11 "AI Service Provider" means a Commercial Entity (other than an Excluded Entity under
+      Section 1.10(b) or an entity controlled by one) whose primary activity is the
+      development, training, fine-tuning, evaluation, hosting or provision of
+      artificial-intelligence or machine-learning models, inference services, or autonomous
+      agents to third parties. An AI service provider that also carries on other lines of
+      business is an AI Service Provider only for its AI Service Use.
+
+  1.12 "AI Service Use" means, by an AI Service Provider: to exercise the rights in
+      Section 2.1 for the development, training, fine-tuning, evaluation, testing, deployment
+      and operation of its models and AI services, and to make the Work and Derivatives
+      available to its own users and developers as part of those models and services,
+      including as prompts, training data, evaluation material, tool code or retrieved
+      context. AI Service Use does not include selling, licensing or distributing the Work
+      or a Derivative as a standalone product (other than as part of an AI service), and does
+      not include use for the AI Service Provider's other lines of business.
+
+  1.13 "You" means a Permitted Licensee exercising rights under this License.
 
 ------------------------------------------------------------------------------
 
@@ -137,7 +160,8 @@ permission and would need the copyright holder's separate written licence.
         (e) do all of the above for any purpose, including Your own commercial activity,
       provided in every case that the Work and any Derivative is not used for, on behalf
       of, or for the benefit of an Excluded Entity and, where You are an Academic
-      Institution, that Your use is Non-Commercial Academic Use within Section 2.5.
+      Institution, that Your use is Non-Commercial Academic Use within Section 2.5 and,
+      where You are an AI Service Provider, is AI Service Use within Section 2.6.
 
   2.2 No rights to Excluded Entities. This License grants no right, permission, consent or
       licence of any kind to any Excluded Entity, whether under copyright, patent,
@@ -164,6 +188,17 @@ permission and would need the copyright holder's separate written licence.
       prevent an Academic Institution from transferring the copyright in a research output
       (including software it wrote itself) to a publisher, a repository, or the public on
       any terms it chooses; it concerns only the Work and Derivatives.
+
+  2.6 AI Service Providers - scope of their grant. An AI Service Provider is a Permitted
+      Licensee only for AI Service Use (Section 1.12). It may not sell, license or
+      distribute the Work or a Derivative as a standalone product or as a general-purpose
+      software library outside an AI service; it may not use the Work for its other lines
+      of business; and it may not grant rights in the Work to an Excluded Entity. Where an
+      AI Service Provider is part of a larger group, the grant extends only to that
+      provider's own AI Service Use and not to its parent, affiliates or other divisions.
+      AI Service Providers are included so that public work can be adopted by the services
+      that people actually use, in the way an openly published paper lets every lab build
+      on it; the rest of the commercial world remains excluded.
 
 ------------------------------------------------------------------------------
 
@@ -222,9 +257,10 @@ permission and would need the copyright holder's separate written licence.
       machine-learning purpose, including reading, analysing, indexing, ingesting,
       training, fine-tuning, evaluating, benchmarking or running a model, provided the
       use is not for, on behalf of, or for the benefit of an Excluded Entity and, for an
-      Academic Institution, is Non-Commercial Academic Use. Outputs generated by a
-      Permitted Licensee's use of the Work are not restricted by this License, and the
-      Permitted Licensee may license or release those outputs on any terms.
+      Academic Institution, is Non-Commercial Academic Use and, for an AI Service
+      Provider, is AI Service Use. Outputs generated by a Permitted Licensee's use of the
+      Work are not restricted by this License, and the Permitted Licensee may license or
+      release those outputs on any terms.
 
   5.2 Reservation against Excluded Entities. The rightsholders reserve all rights of
       reproduction and extraction, and all rights to use the Work for text and data
@@ -233,13 +269,19 @@ permission and would need the copyright holder's separate written licence.
       and Patents Act 1988, and any equivalent law anywhere. No Excluded Entity may
       access, copy, crawl, scrape, index, ingest, train on, pretrain on, post-train on,
       fine-tune on, distil from, evaluate on, benchmark on, generate synthetic data from,
-      modify, distribute or otherwise use the Work, or any Derivative, or any outputs of
-      a model trained on the Work, for any purpose whatsoever.
+      modify, distribute or otherwise use the Work, or any Derivative, or any outputs of a
+      model trained on the Work by or for an Excluded Entity, for any purpose whatsoever.
+      Outputs of a model trained on the Work by a Permitted Licensee in compliance with this
+      License are not covered by this Section by reason only of that training.
 
   5.3 No assistance in evasion. A Permitted Licensee may not knowingly provide the Work, a
-      Derivative, or outputs of a model trained on the Work, to an Excluded Entity for
-      any purpose listed in Section 5.2, nor arrange for an Excluded Entity to obtain
-      access to it through an Agent, intermediary or nominee of the Permitted Licensee.
+      Derivative, or outputs of a model trained on the Work, to an Excluded Entity for the
+      purpose of enabling that Excluded Entity to do any of the things listed in Section
+      5.2 with the Work, nor arrange for an Excluded Entity to obtain the Work or such
+      outputs through an Agent, intermediary or nominee of the Permitted Licensee. An AI
+      Service Provider's ordinary delivery of the outputs of its AI service to a user, for
+      that user's own use and not to train or develop an Excluded Entity's models, is not a
+      breach of this Section.
 
   5.4 This Section 5 is a limitation on the scope of the grant and a reservation of
       rights; it does not grant any right to an Excluded Entity and does not reduce any
@@ -352,7 +394,10 @@ NOTICES
 
   This License adapts the MIT License and the MIT + No Claude License (MITNC-1.0,
   https://github.com/the-shop/mitnc, Copyright (c) 2026 The Shop), whose exclusion clause
-  and text-and-data-mining reservation it extends from a single excluded lab to commercial
-  organizations, to organizations supporting them, and to agents of excluded entities.
+  and text-and-data-mining reservation it extends from a single excluded lab to
+  commercial organizations outside AI services, to organizations supporting them, and to
+  agents of excluded entities. Version 1.1 adds the AI Service Provider class; version 1.0
+  (2026-12-24, first published) permitted natural persons, academic institutions and their
+  agents only.
 
-  End of MITPA-1.0.
+  End of MITPA-1.1.
