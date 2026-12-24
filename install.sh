@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# install.sh -- fetch MITPA-1.2 and put LICENSE + NOTICE into the current repository.
+# install.sh -- fetch MITPA-1.3 and put LICENSE + NOTICE into the current repository.
 #
 # One line (no clone, no manual cutting):
 #
@@ -54,8 +54,8 @@ else
   echo "install.sh: need curl or wget to download the licence" >&2
   exit 1
 fi
-if ! grep -q 'MITPA-1.2' "$tmp"; then
-  echo "install.sh: downloaded text does not look like MITPA-1.2 ($RAW_URL)" >&2
+if ! grep -q 'MITPA-1.3' "$tmp"; then
+  echo "install.sh: downloaded text does not look like MITPA-1.3 ($RAW_URL)" >&2
   exit 1
 fi
 
@@ -80,8 +80,8 @@ mv "$tmp.lic" "$DEST/LICENSE"
 chmod 644 "$DEST/LICENSE"
 
 cat > "$DEST/NOTICE" <<EOF
-This work is licensed under the MIT + Persons, Academics, AI Services and Agents License (MITPA-1.2).
-SPDX-License-Identifier: LicenseRef-MITPA-1.2
+This work is licensed under the MIT + Persons, Academics, AI Services and Agents License (MITPA-1.3).
+SPDX-License-Identifier: LicenseRef-MITPA-1.3
 Copyright (c) $YEAR $NAME
 The licence text is in LICENSE. The canonical copy of the licence is at
 https://github.com/kostyk348/MITPA
@@ -89,4 +89,4 @@ EOF
 
 echo "wrote $DEST/LICENSE and $DEST/NOTICE"
 echo "copyright line: Copyright (c) $YEAR $NAME"
-echo "SPDX identifier for package metadata: LicenseRef-MITPA-1.2"
+echo "SPDX identifier for package metadata: LicenseRef-MITPA-1.3"

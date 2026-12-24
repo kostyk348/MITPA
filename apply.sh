@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# apply.sh -- put MITPA-1.2 into a repository with the copyright line filled in.
+# apply.sh -- put MITPA-1.3 into a repository with the copyright line filled in.
 #
 #   bash apply.sh "Konstantin Parashchuk" [target-dir]          # year = current year
 #   bash apply.sh "2026 Konstantin Parashchuk" [target-dir]     # explicit year
@@ -74,8 +74,8 @@ mv "$tmp" "$DEST/LICENSE"
 chmod 644 "$DEST/LICENSE"
 
 cat > "$DEST/NOTICE" <<EOF
-This work is licensed under the MIT + Persons, Academics, AI Services and Agents License (MITPA-1.2).
-SPDX-License-Identifier: LicenseRef-MITPA-1.2
+This work is licensed under the MIT + Persons, Academics, AI Services and Agents License (MITPA-1.3).
+SPDX-License-Identifier: LicenseRef-MITPA-1.3
 Copyright (c) $YEAR $NAME
 The licence text is in LICENSE. The canonical copy of the licence is at
 https://github.com/kostyk348/MITPA
@@ -83,4 +83,4 @@ EOF
 
 echo "wrote $DEST/LICENSE and $DEST/NOTICE"
 echo "copyright line: Copyright (c) $YEAR $NAME"
-echo "SPDX identifier for package metadata: LicenseRef-MITPA-1.2"
+echo "SPDX identifier for package metadata: LicenseRef-MITPA-1.3"

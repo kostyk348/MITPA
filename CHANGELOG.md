@@ -3,6 +3,22 @@
 One version per licence text. Edits after publication become a new version, never an in-place
 change of a version that somebody has already applied to a repository.
 
+## 1.3 -- 2026-12-24
+
+Closes a hole in the unauthorised-use fee: a Natural Person or Academic Institution whose breach
+is a missed NOTICE (3.1) has 30 days to cure under 9.2, and the fee must not start counting
+during those 30 days.
+
+- 9.5 rewritten as (a) and (b): (a) an Excluded Entity, or any other person who never held a
+  licence, pays from the first day of unauthorised use; (b) a person who held a licence pays
+  only for use after the Section 9.2 cure period has expired without cure, from the first day
+  after that expiry — and from the first day of unauthorised use only if the breach was
+  intentional or the person had no right to cure.
+- 9.5 now says expressly: no fee is payable by a Permitted Licensee whose breach was
+  unintentional and who cured it within that cure period.
+- No other change to the operative terms; Anthropic, PBC exclusion (1.10(b)) unchanged.
+- SPDX: LicenseRef-MITPA-1.3.
+
 ## 1.2 -- 2026-12-24
 
 Makes the AI Service Provider class fit large companies with an AI unit and moves the repository

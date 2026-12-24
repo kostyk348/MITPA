@@ -1,4 +1,4 @@
-# What MITPA-1.2 can and cannot do
+# What MITPA-1.3 can and cannot do
 
 The licence is short; the law behind it is not. This page states plainly where the teeth are, where
 they are not, and which drafting choices a careful lawyer might question. It is not legal advice;
@@ -37,7 +37,11 @@ it is what the draft says and what it assumes.
    stop users from using or sharing outputs for research, evaluation or building other models;
    breach ends the provider's 2.6 rights.
 10. **It states an unauthorised-use fee** (9.5): EUR 1,000 per calendar month (or part) for use
-    without a licence, as a reasonable royalty — not a licence, not a cure.
+    without a licence, as a reasonable royalty — not a licence, not a cure. It is gated by the
+    9.2 cure period for anyone who held a licence: no fee for an unintentional breach cured
+    within 30 days after written notice, the fee runs only from the day after an uncured cure
+    period (or from day one if the breach is intentional); Excluded Entities and other persons
+    who never held a licence pay from the first day.
 
 ## What it cannot do
 
@@ -108,7 +112,11 @@ The carve-out tries to keep that path open without letting the whole of industry
 - **Unauthorised-use fee (9.5)** is framed as an agreed royalty for use without a licence,
   **not** as an automatic licence and **not** as a penalty. Copyright law already gives damages;
   9.5 puts a number on the floor (EUR 1,000 per month) so a rights holder has something concrete
-  to claim. Risky parts: in common-law courts a sum that is really a penalty is unenforceable
+  to claim. Version 1.3 gates it behind the 9.2 cure period for anyone who held a licence: a
+  Natural Person or university whose breach is an unintentional missed NOTICE and who cures it
+  within 30 days after written notice owes nothing, and the fee for such a licensee starts
+  only the day after the uncured cure period; an Excluded Entity, never licensed, owes from
+  day one. Risky parts: in common-law courts a sum that is really a penalty is unenforceable
   (liquidated damages must be a genuine estimate of loss); in the EU a fees-on-breach clause may
   be reviewed for unfairness; and the fee cannot bind an excluded entity that never accepted the
   licence. 9.5 therefore operates only "to the extent applicable law permits"; if a court strikes

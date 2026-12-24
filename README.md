@@ -1,7 +1,7 @@
-# MIT + Persons, Academics, AI Services and Agents License (`MITPA-1.2`)
+# MIT + Persons, Academics, AI Services and Agents License (`MITPA-1.3`)
 
-[![License: MITPA-1.2](https://img.shields.io/badge/license-MITPA--1.2-red.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.2-blue.svg)](CHANGELOG.md)
+[![License: MITPA-1.3](https://img.shields.io/badge/license-MITPA--1.3-red.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.3-blue.svg)](CHANGELOG.md)
 [![Source-available](https://img.shields.io/badge/status-source--available%2C%20not%20OSI%20open%20source-orange)](#this-is-source-available-not-osi-open-source)
 [![Derived from MIT + MITNC-1.0](https://img.shields.io/badge/derived%20from-MIT%20%2B%20MITNC--1.0-6e7681.svg)](https://github.com/the-shop/mitnc)
 [![Adopted in 43 repositories](https://img.shields.io/badge/adopted%20in-43%20repositories-brightgreen.svg)](ADOPTED.md)
@@ -14,7 +14,7 @@
 people actually use, and for the software agents that work for any of them. No other commercial
 organizations. No Anthropic, PBC.**
 
-`MITPA-1.2` grants the usual MIT permissions — use, copy, modify, merge, publish, distribute,
+`MITPA-1.3` grants the usual MIT permissions — use, copy, modify, merge, publish, distribute,
 sublicense, sell, for any purpose including the individual's own business — to:
 
 - **Natural Persons** (individuals acting in their own name, including sole traders);
@@ -36,7 +36,7 @@ A licence cannot create a motive, but it can remove one. If the work cannot be u
 services people use every day, publishing it openly buys less: fewer users, fewer citations,
 less adoption. The Transformer paper is the standard example — Google published *Attention Is All
 You Need* for anyone to build on, and the result was an entire field, which no restrictive
-licence could have produced. `MITPA-1.2` tries to keep that half of the open-research bargain
+licence could have produced. `MITPA-1.3` tries to keep that half of the open-research bargain
 while still refusing the part of industry that the author does not want to feed.
 
 The class is defined by a **distinct AI line, unit, division or team**, not by the company's
@@ -86,7 +86,10 @@ that subparagraph is a one-line change (and renaming the result, as with any var
     to stop its users from using or sharing the outputs of its models or services for research,
     evaluation or building other (including competing) models; breach ends its rights under 2.6.
 14. **Unauthorised-use fee** (9.5): EUR 1,000 per calendar month (or part) for use without a
-    licence, an agreed royalty; it is not a licence and does not cure the breach.
+    licence, an agreed royalty; it is not a licence and does not cure the breach. Gated by the
+    cure period: a Permitted Licensee's fee runs only after an uncured 9.2 cure period (or from
+    day one if the breach is intentional); no fee is payable for an unintentional breach cured
+    within 30 days after written notice; an Excluded Entity pays from day one.
 
 ## Version history in one line
 
@@ -94,7 +97,8 @@ that subparagraph is a one-line change (and renaming the result, as with any var
 |---|---|---|
 | 1.0 (2026-12-24) | natural persons; academic institutions (non-commercial); agents of either | persons-only-plus-academia; no AI services class |
 | 1.1 (2026-12-24) | the above + AI Service Providers (AI Service Use) | adds the Attention-paradigm incentive; Anthropic still excluded |
-| **1.2 (2026-12-24)** | the above; AI Service Providers defined by a distinct AI line, unit, division or team | large companies qualify for their AI unit; rest of the company excluded; Anthropic still excluded; repository renamed MITPA |
+| 1.2 (2026-12-24) | the above; AI Service Providers defined by a distinct AI line, unit, division or team | large companies qualify for their AI unit; rest of the company excluded; Anthropic still excluded; repository renamed MITPA |
+| **1.3 (2026-12-24)** | as 1.2 | 9.5 fee gated behind the 9.2 cure period for licensees: no fee for an unintentional breach cured within 30 days after written notice; Excluded Entities from day one |
 
 ## Why MITPA, not MIT, AGPL or BSL
 
@@ -104,7 +108,7 @@ that subparagraph is a one-line change (and renaming the result, as with any var
 | **Apache-2.0** | MIT + an express patent grant | notices, patent retaliation | nobody |
 | **AGPL-3.0** | copyleft: network users must get the source | reciprocal sharing of derived code | everyone who wants a closed product — including individuals and small teams |
 | **BSL-1.1 / FSL** | source-available now, open source after 2–4 years | a paid licence during the delay; terms per vendor | everyone during the delay |
-| **MITPA-1.2** | MIT-style rights to people, academic research and AI services | notices; changes stated | commercial organizations (outside AI Service Use) and Anthropic, PBC |
+| **MITPA-1.3** | MIT-style rights to people, academic research and AI services | notices; changes stated | commercial organizations (outside AI Service Use) and Anthropic, PBC |
 
 Pick **MIT** for maximum adoption with no friction, **AGPL** if the derived code must stay open,
 **BSL/FSL** if you plan to sell exceptions later. Pick **MITPA** when you want the work used by
@@ -145,20 +149,20 @@ tmp=$(mktemp) &&
 
 ### Package metadata
 
-The custom SPDX identifier is **`LicenseRef-MITPA-1.2`** (validators reject a bare `MITPA-1.2` in
+The custom SPDX identifier is **`LicenseRef-MITPA-1.3`** (validators reject a bare `MITPA-1.3` in
 an SPDX expression).
 
 | Ecosystem | Field |
 |---|---|
 | `package.json` (npm) | `"license": "SEE LICENSE IN LICENSE"` |
 | `Cargo.toml` (Rust) | `license-file = "LICENSE"` (remove any `license = "..."` key: Cargo treats them as mutually exclusive) |
-| `pyproject.toml` (PEP 639) | `license = "LicenseRef-MITPA-1.2"` and `license-files = ["LICENSE"]` |
-| SPDX headers | `SPDX-License-Identifier: LicenseRef-MITPA-1.2` |
+| `pyproject.toml` (PEP 639) | `license = "LicenseRef-MITPA-1.3"` and `license-files = ["LICENSE"]` |
+| SPDX headers | `SPDX-License-Identifier: LicenseRef-MITPA-1.3` |
 
 Badge:
 
 ```markdown
-[![License: MITPA-1.2](https://img.shields.io/badge/License-MITPA--1.2-red.svg)](https://github.com/kostyk348/MITPA)
+[![License: MITPA-1.3](https://img.shields.io/badge/License-MITPA--1.3-red.svg)](https://github.com/kostyk348/MITPA)
 ```
 
 ### Crawler directives
@@ -176,7 +180,7 @@ It is a signal, not a licence condition, and it does not govern GitHub-hosted pa
 | Maybe also allow all non-profits | widen 1.6(a) in a separate variant; see `POLICY.md` on why this draft limits it to education and research |
 
 Any edit is a new licence with its own name. Do not change `LICENSE` in place and keep calling it
-`MITPA-1.2`.
+`MITPA-1.3`.
 
 ## File layout
 
@@ -189,7 +193,7 @@ Any edit is a new licence with its own name. Do not change `LICENSE` in place an
 | `robots.txt.example` | Crawler directives for a self-hosted site |
 | `POLICY.md` | What the licence can and cannot do legally |
 | `CHANGELOG.md` | Version history |
-| `ADOPTED.md` | The 43 repositories relicensed to MITPA-1.2, with the commit link for each and notes on what was not touched |
+| `ADOPTED.md` | The 43 repositories relicensed to MITPA-1.3, with the commit link for each and notes on what was not touched |
 | `migration/` | The actual bash + perl pipeline that did the relicensing: survey, classify, relicense, text fixups, commit (`migration/README.md`) |
 
 ## Licence of this repository

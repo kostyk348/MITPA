@@ -1,8 +1,8 @@
 {
-  "id": "LicenseRef-MITPA-1.2",
+  "id": "LicenseRef-MITPA-1.3",
   "name": "MIT + Persons, Academics, AI Services and Agents License",
-  "short_name": "MITPA-1.2",
-  "version": "1.2",
+  "short_name": "MITPA-1.3",
+  "version": "1.3",
   "date": "2026-12-24",
   "canonical_url": "https://github.com/kostyk348/MITPA",
   "language": "eng",
@@ -17,7 +17,8 @@
   "versions": {
     "1.0": "natural persons, academic institutions (non-commercial), their agents",
     "1.1": "1.0 plus AI Service Providers for AI Service Use",
-    "1.2": "AI Service Provider defined by a distinct AI line, unit, division or team rather than primary activity; adds declaration (3.5), no-enclosure of outputs (5.5), unauthorised-use fee (9.5); Anthropic PBC exclusion kept"
+    "1.2": "AI Service Provider defined by a distinct AI line, unit, division or team rather than primary activity; adds declaration (3.5), no-enclosure of outputs (5.5), unauthorised-use fee (9.5); Anthropic PBC exclusion kept",
+    "1.3": "9.5 unauthorised-use fee gated by the 9.2 cure period for licensees: no fee for an unintentional breach cured within 30 days after written notice; Excluded Entities pay from the first day"
   },
   "licensees": {
     "natural_person": true,
@@ -139,6 +140,8 @@
     "amount": 1000,
     "currency": "EUR",
     "per": "calendar month or part",
-    "note": "reasonable royalty; payment is not a licence and does not cure the breach"
+    "note": "reasonable royalty; payment is not a licence and does not cure the breach",
+    "applies_after_cure_period_for_licensees": true,
+    "excluded_entities_from_first_day": true
   }
 }
