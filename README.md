@@ -87,7 +87,7 @@ Or fetch the text directly:
 
 ```sh
 tmp=$(mktemp) &&
-  curl -fsSL https://raw.githubusercontent.com/kostyk348/MITPA-1.0/main/LICENSE -o "$tmp" &&
+  curl -fsSL https://raw.githubusercontent.com/kostyk348/MITPA-1.0/master/LICENSE -o "$tmp" &&
   awk -v name="YOUR NAME" -v year="2026" '{ gsub(/<COPYRIGHT HOLDER>/, name); gsub(/<YEAR>/, year); print }' "$tmp" > LICENSE &&
   rm -f "$tmp"
 ```
