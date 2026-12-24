@@ -1,0 +1,80 @@
+{
+  "id": "LicenseRef-MITPA-1.0",
+  "name": "MIT + Persons, Academics and Agents License",
+  "short_name": "MITPA-1.0",
+  "version": "1.0",
+  "date": "2026-12-24",
+  "canonical_url": "https://github.com/kostyk348/MITPA-1.0",
+  "language": "eng",
+  "osi_approved": false,
+  "fsf_free": false,
+  "debian_free": false,
+  "source_available": true,
+  "derived_from": ["MIT", "MITNC-1.0"],
+  "licensees": {
+    "natural_person": true,
+    "sole_trader_in_own_name": true,
+    "agent_of_natural_person": true,
+    "academic_institution_non_commercial_academic_use": true,
+    "agent_of_academic_institution": true,
+    "commercial_entity": false,
+    "organization_controlled_by_commercial_entity": false,
+    "organization_other_than_academic_institution": false,
+    "anthropic_pbc": false,
+    "affiliate_of_anthropic": false,
+    "employee_or_contractor_acting_for_excluded_entity": false,
+    "agent_of_excluded_entity": false
+  },
+  "academic_use": {
+    "allowed": ["teaching", "study", "non-commercial-research", "publishing-research-outputs"],
+    "not_allowed": ["commercial-products", "paid-services", "work-for-a-commercial-partner", "spin-offs-without-license"],
+    "definition": "university, college, school, library, archive, museum, or not-for-profit research institute or research hospital, not a Commercial Entity and not controlled by one"
+  },
+  "permissions": [
+    "use",
+    "copy",
+    "modify",
+    "merge",
+    "publish",
+    "distribute",
+    "sublicense-to-permitted-licensees",
+    "sell",
+    "commercial-use-by-natural-person",
+    "ai-training-by-permitted-licensees",
+    "ai-evaluation-by-permitted-licensees"
+  ],
+  "conditions": [
+    "copyright-notice",
+    "license-notice",
+    "state-changes",
+    "no-distribution-to-excluded-entities",
+    "sublicense-only-to-permitted-licensees-and-on-same-terms"
+  ],
+  "limitations": [
+    "no-warranty",
+    "no-liability",
+    "no-trademark-license",
+    "nontransferable",
+    "patent-grant-to-permitted-licensees-only"
+  ],
+  "ai": {
+    "training_allowed_for": ["natural_person", "agent_of_natural_person", "academic_institution_non_commercial_academic_use"],
+    "training_prohibited_for": ["commercial_entity", "anthropic_pbc", "agent_of_excluded_entity"],
+    "outputs_of_permitted_use": "unrestricted",
+    "tdm_reservation": "EU Directive 2019/790 Art. 4(3); UK CDPA s.29A; equivalent worldwide",
+    "anti_evasion": "no routing the work or model outputs to an excluded entity"
+  },
+  "agent_notice": {
+    "the_principal_holds_the_rights": true,
+    "agent_acts_on_behalf_of": ["natural_person", "academic_institution"],
+    "agent_without_legal_personality": true,
+    "excluded_if_created_or_operated_for_excluded_entity": true
+  },
+  "warranty": "AS IS, no warranty; mandatory statutory rights of a lawful acquirer preserved",
+  "termination": {
+    "automatic_on_breach": true,
+    "cure_period_days_for_unintentional_breach": 30,
+    "downstream_compliant_licensees_unaffected": true
+  },
+  "license_text_license": "CC0-1.0"
+}

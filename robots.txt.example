@@ -1,0 +1,66 @@
+# robots.txt directives for a self-hosted site (docs, blog, mirrors).
+#
+# Two honest caveats:
+#   * robots.txt is a crawling signal, not a licence condition. The licence condition is in
+#     LICENSE. A crawler that ignores robots.txt is not thereby licensed.
+#   * robots.txt does not govern GitHub-hosted pages, which are served under GitHub's
+#     terms. Nothing here can turn a public repository into a closed one.
+#
+# The list below covers well-known corporate crawlers. It cannot tell an individual's
+# agent from a company's agent, because crawlers do not introduce themselves by principal.
+
+# Anthropic (excluded explicitly by the licence)
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Other large model / training crawlers (organizations are excluded by the licence anyway)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: cohere-training-data-crawler
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
